@@ -12,6 +12,27 @@ export const PROFILE = {
 
 export const PROJECTS = [
   {
+    id: 'tracepath',
+    name: 'Tracepath',
+    subtitle: 'AI Learning Management Platform',
+    category: 'EdTech & AI',
+    year: '2026',
+    domain: 'ai-learning-management-platform.vercel.app',
+    liveUrl: 'https://ai-learning-management-platform.vercel.app/',
+    githubUrl: 'https://github.com/ShaikSohel1/ai-learning-management-platform',
+    image: '/images/tracepath.png',
+    summary:
+      'A full-stack AI-assisted learning management system designed to turn broad technical goals into structured roadmaps, interactive modules, and measurable progress.',
+    highlights: [
+      'AI-assisted curriculum generation tailored into structured learning paths',
+      'Interactive module views with milestone completion and progress tracking',
+      'Clean Spring Boot REST API architecture backed by PostgreSQL',
+      'Responsive React + Tailwind CSS interface optimized for focused study',
+    ],
+    stack: ['Java', 'Spring Boot', 'React', 'Tailwind CSS', 'PostgreSQL'],
+    accent: 'purple',
+  },
+  {
     id: 'cloudvault',
     name: 'CloudVault',
     subtitle: 'Cloud File Storage System',
@@ -61,27 +82,6 @@ export const PROJECTS = [
     ],
     stack: ['Java', 'Spring Boot', 'React', 'Tailwind CSS', 'Neon PostgreSQL'],
     accent: 'emerald',
-  },
-  {
-    id: 'tracepath',
-    name: 'Tracepath',
-    subtitle: 'AI Learning Management Platform',
-    category: 'EdTech & AI',
-    year: '2026',
-    domain: 'ai-learning-management-platform.vercel.app',
-    liveUrl: 'https://ai-learning-management-platform.vercel.app/',
-    githubUrl: 'https://github.com/ShaikSohel1/ai-learning-management-platform',
-    image: '/images/tracepath.png',
-    summary:
-      'A full-stack AI-assisted learning management system designed to turn broad technical goals into structured roadmaps, interactive modules, and measurable progress.',
-    highlights: [
-      'AI-assisted curriculum generation tailored into structured learning paths',
-      'Interactive module views with milestone completion and progress tracking',
-      'Clean Spring Boot REST API architecture backed by PostgreSQL',
-      'Responsive React + Tailwind CSS interface optimized for focused study',
-    ],
-    stack: ['Java', 'Spring Boot', 'React', 'Tailwind CSS', 'PostgreSQL'],
-    accent: 'purple',
   },
 ]
 
