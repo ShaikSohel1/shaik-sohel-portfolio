@@ -10,6 +10,12 @@ export const PROFILE = {
   resumeUrl: '/Sohel_Resume.pdf',
 }
 
+// Replace accessKey with your Web3Forms key (https://web3forms.com)
+export const CONTACT_FORM = {
+  endpoint: 'https://api.web3forms.com/submit',
+  accessKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
+}
+
 export const PROJECTS = [
   {
     id: 'tracepath',

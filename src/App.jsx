@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import AboutStatement from './components/AboutStatement'
@@ -7,8 +7,11 @@ import ProjectsShowcase from './components/ProjectsShowcase'
 import ExperienceCards from './components/ExperienceCards'
 import FaqSection from './components/FaqSection'
 import Footer from './components/Footer'
+import ContactModal from './components/ContactModal'
 
 export default function App() {
+  const [isContactOpen, setIsContactOpen] = useState(false)
+
   useEffect(() => {
     if (window.location.hash) {
       window.history.replaceState(null, '', window.location.pathname)
@@ -32,18 +35,21 @@ export default function App() {
     return () => document.removeEventListener('click', handleAnchorClick)
   }, [])
 
+  const openContact = () => setIsContactOpen(true)
+
   return (
     <div className="min-h-screen bg-[#F7F7F7] text-[#141414]">
-      <Navbar />
+      <Navbar onOpenContact={openContact} />
       <main>
         <Hero />
         <AboutStatement />
         <WhyMe />
         <ProjectsShowcase />
-        <ExperienceCards />
-        <FaqSection />
+        <ExperienceCards onOpenContact={openContact} />
+        <FaqSection onOpenContact={openContact} />
       </main>
       <Footer />
+      <ContactModal isOpen={isContactOpen} onClose={() => setIsContactOpen(false)} />
     </div>
   )
 }

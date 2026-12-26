@@ -3,7 +3,7 @@ import { Linkedin, Minus, Plus, Send } from 'lucide-react'
 import { FAQS, PROFILE } from '../data/projects'
 import Reveal from './Reveal'
 
-export default function FaqSection() {
+export default function FaqSection({ onOpenContact }) {
   const [openIndex, setOpenIndex] = useState(0)
 
   const toggleIndex = (idx) => {
@@ -44,12 +44,13 @@ export default function FaqSection() {
                 </p>
 
                 <div className="flex items-center gap-2.5">
-                  <a
-                    href={`mailto:${PROFILE.email}?subject=Let's%20Connect%20-%20Shaik%20Sohel`}
-                    className="flex-1 inline-flex items-center justify-center rounded-xl bg-[#141414] text-white px-4 py-3 text-sm font-medium shadow-[0_4px_14px_rgba(0,0,0,0.14)] hover:bg-[#222222] hover:-translate-y-0.5 transition-all"
+                  <button
+                    type="button"
+                    onClick={onOpenContact}
+                    className="flex-1 inline-flex items-center justify-center rounded-xl bg-[#141414] text-white px-4 py-3 text-sm font-medium shadow-[0_4px_14px_rgba(0,0,0,0.14)] hover:bg-[#222222] hover:-translate-y-0.5 transition-all cursor-pointer"
                   >
                     Contact Me
-                  </a>
+                  </button>
                   <a
                     href={PROFILE.linkedinUrl}
                     target="_blank"
@@ -62,8 +63,8 @@ export default function FaqSection() {
                   </a>
                   <a
                     href={`mailto:${PROFILE.email}`}
-                    aria-label="Send email to Shaik Sohel"
-                    title={PROFILE.email}
+                    aria-label="Open in mail app"
+                    title="Open in mail app"
                     className="w-11 h-11 rounded-xl bg-white border border-[#E5E5E5] shadow-[0_2px_10px_rgba(0,0,0,0.04)] flex items-center justify-center text-[#3B82F6] hover:bg-blue-50/40 hover:-translate-y-0.5 transition-all shrink-0"
                   >
                     <Send className="w-4 h-4" />

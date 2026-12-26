@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { id: 'contact', label: 'Contact' },
 ]
 
-export default function Navbar() {
+export default function Navbar({ onOpenContact }) {
   const [activeId, setActiveId] = useState('home')
 
   useEffect(() => {
@@ -86,14 +86,15 @@ export default function Navbar() {
           >
             <Linkedin className="w-4 h-4 stroke-[1.8]" />
           </a>
-          <a
-            href={`mailto:${PROFILE.email}`}
-            aria-label="Send Email"
-            title={`Email ${PROFILE.email}`}
-            className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-white border border-[#E8E8E8] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex items-center justify-center text-[#3B82F6] hover:bg-blue-50/40 hover:-translate-y-0.5 transition-all"
+          <button
+            type="button"
+            onClick={onOpenContact}
+            aria-label="Send Message"
+            title="Send a Message"
+            className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-white border border-[#E8E8E8] shadow-[0_1px_3px_rgba(0,0,0,0.04)] flex items-center justify-center text-[#3B82F6] hover:bg-blue-50/40 hover:-translate-y-0.5 transition-all cursor-pointer"
           >
             <Send className="w-4 h-4 stroke-[1.8]" />
-          </a>
+          </button>
         </div>
       </nav>
 

@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, FileDown, Github, Send } from 'lucide-react'
+import { ArrowRight, CheckCircle2, FileDown, Github, Linkedin, Send } from 'lucide-react'
 import { PROFILE } from '../data/projects'
 import Reveal from './Reveal'
 
@@ -17,7 +17,7 @@ const EDUCATION_ITEMS = [
   'Production deployments across Vercel, Render, Supabase & Neon',
 ]
 
-export default function ExperienceCards() {
+export default function ExperienceCards({ onOpenContact }) {
   return (
     <section id="experience" className="py-16 sm:py-24 px-4 sm:px-6">
       <div className="max-w-5xl mx-auto">
@@ -63,10 +63,13 @@ export default function ExperienceCards() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <a
-                  href={`mailto:${PROFILE.email}`}
+                  href={PROFILE.linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#141414] text-white px-5 py-3 text-sm font-medium shadow-[0_4px_14px_rgba(0,0,0,0.14)] hover:bg-[#222222] hover:-translate-y-0.5 transition-all"
                 >
-                  <span>Let&apos;s Connect</span>
+                  <Linkedin className="w-4 h-4" />
+                  <span>LinkedIn</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
                 <a
@@ -119,19 +122,21 @@ export default function ExperienceCards() {
               <div className="flex flex-wrap items-center gap-3">
                 <a
                   href={PROFILE.resumeUrl}
-                  download="Sohel_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#141414] text-white px-5 py-3 text-sm font-medium shadow-[0_4px_14px_rgba(0,0,0,0.14)] hover:bg-[#222222] hover:-translate-y-0.5 transition-all"
                 >
                   <FileDown className="w-4 h-4" />
                   <span>Download Resume</span>
                 </a>
-                <a
-                  href={`mailto:${PROFILE.email}`}
-                  className="inline-flex items-center gap-2 rounded-xl bg-white text-[#141414] border border-[#E5E5E5] px-5 py-3 text-sm font-medium shadow-[0_2px_10px_rgba(0,0,0,0.04)] hover:bg-gray-50 hover:-translate-y-0.5 transition-all"
+                <button
+                  type="button"
+                  onClick={onOpenContact}
+                  className="inline-flex items-center gap-2 rounded-xl bg-white text-[#141414] border border-[#E5E5E5] px-5 py-3 text-sm font-medium shadow-[0_2px_10px_rgba(0,0,0,0.04)] hover:bg-gray-50 hover:-translate-y-0.5 transition-all cursor-pointer"
                 >
                   <span>Send Message</span>
                   <Send className="w-4 h-4 text-[#3B82F6]" />
-                </a>
+                </button>
               </div>
             </div>
           </div>
