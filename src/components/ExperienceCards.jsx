@@ -118,7 +118,9 @@ export default function ExperienceCards() {
 
               <div className="flex flex-wrap items-center gap-3">
                 <a
-                  href={`mailto:${PROFILE.email}?subject=Resume%20Request%20-%20Shaik%20Sohel`}
+                  href={PROFILE.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#141414] text-white px-5 py-3 text-sm font-medium shadow-[0_4px_14px_rgba(0,0,0,0.14)] hover:bg-[#222222] hover:-translate-y-0.5 transition-all"
                 >
                   <FileDown className="w-4 h-4" />

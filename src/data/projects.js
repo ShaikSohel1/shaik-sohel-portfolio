@@ -7,7 +7,7 @@ export const PROFILE = {
   githubHandle: 'ShaikSohel1',
   linkedinUrl: 'https://www.linkedin.com/in/shaiksohel553/',
   linkedinHandle: 'shaiksohel553',
-  resumeUrl: '#experience', // Swap with '/Shaik_Sohel_Resume.pdf' when ready
+  resumeUrl: '/Sohel_Resume.pdf',
 }
 
 export const PROJECTS = [
